@@ -8,15 +8,18 @@
 
 ## 实训中心 3D 效果图一览
 
-### 1. 24 桌 48 席实训大厅全景与平面排布
+### 1. 实训中心宽幅全景剖切图（24 桌 + 制造沙盘 + 越障训练场 + 86 寸大屏）
+![全景剖切渲染图](previews/panorama_cutaway.png)
+
+### 2. 24 桌 48 席实训大厅全景与平面排布
 ![实训大厅全景](previews/ai_lab24/hall.png)
 
 ![24桌平面排布](previews/ai_lab24/deskplan.png)
 
-### 2. 双人 AI 机器人工训桌样机
+### 3. 双人 AI 机器人工训桌样机
 ![AI工训桌样机](assets/training_workstation/previews/hero.png)
 
-### 3. 北侧微缩沙盘与碎石坑越障训练场
+### 4. 北侧微缩沙盘与碎石坑越障训练场
 ![北侧沙盘全景](previews/debug_center_north_5x4_overview.png)
 
 ![碎石坑训练场](previews/gravel_pit_overview.png)

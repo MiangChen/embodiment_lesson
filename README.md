@@ -6,7 +6,7 @@
 
 ## 实训中心 3D 场景预览
 
-![24桌48席实训大厅全景](scene/previews/ai_lab24/hall.png)
+![具身智能机器人教学实训中心全景剖切渲染图](scene/previews/panorama_cutaway.png)
 
 | 双人 AI 机器人工训桌样机 | 具身智能越障训练场（碎石坑/台阶/斜坡） |
 | :---: | :---: |
