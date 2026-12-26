@@ -1,0 +1,72 @@
+{
+  "title": "03  教学扩声设备·壁挂主副音箱",
+  "overall_bounds_mm": [
+    [
+      -270.0,
+      -262.0,
+      0.0
+    ],
+    [
+      270.0,
+      0.0,
+      330.0
+    ],
+    [
+      540.0,
+      262.0,
+      330.0
+    ]
+  ],
+  "children": {
+    "01  左  |  主音箱": [
+      [
+        -270.0,
+        -262.0,
+        0.0
+      ],
+      [
+        -34.0,
+        0.0,
+        330.0
+      ],
+      [
+        236.0,
+        262.0,
+        330.0
+      ]
+    ],
+    "02  右  |  副音箱": [
+      [
+        34.0,
+        -262.0,
+        0.0
+      ],
+      [
+        270.0,
+        0.0,
+        330.0
+      ],
+      [
+        236.0,
+        262.0,
+        330.0
+      ]
+    ]
+  },
+  "meshes": 11,
+  "triangles": 25314,
+  "checks": {
+    "baffle_width_mm": 196,
+    "cabinet_height_mm": 330,
+    "pair_count": 1,
+    "woofer_in": 5.5,
+    "tweeter_in": 3
+  },
+  "blend_validated": true,
+  "glb_validated": true,
+  "images_embedded": 2,
+  "sha256": {
+    "speakers.blend": "c92686702d76310ccf410798d5d28c76deaeca5211e7c04c1fa61857c1c233aa",
+    "speakers.glb": "e08379d6d89a5583b95a99769b8d63f50736a292588047172fafae5a68b7cdff"
+  }
+}

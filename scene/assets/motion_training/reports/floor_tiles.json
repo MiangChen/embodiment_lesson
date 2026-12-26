@@ -1,0 +1,62 @@
+{
+  "title": "07  运动训练拼接软地",
+  "overall_bounds_mm": [
+    [
+      -1750.0,
+      -1250.0,
+      0.0
+    ],
+    [
+      1750.0,
+      1250.0,
+      20.0
+    ],
+    [
+      3500.0,
+      2500.0,
+      20.0
+    ]
+  ],
+  "children": {
+    "01  软地  |  35 块可拆塑胶垫": [
+      [
+        -1750.0,
+        -1250.0,
+        0.0
+      ],
+      [
+        1750.0,
+        1250.0,
+        20.0
+      ],
+      [
+        3500.0,
+        2500.0,
+        20.0
+      ]
+    ]
+  },
+  "meshes": 35,
+  "triangles": 13160,
+  "checks": {
+    "tiles": 35,
+    "pattern": [
+      7,
+      5
+    ],
+    "tile_mm": [
+      500,
+      500,
+      20
+    ],
+    "top_layer_mm": 7,
+    "area_m2": 8.75
+  },
+  "blend_validated": true,
+  "glb_validated": true,
+  "images_embedded": 2,
+  "sha256": {
+    "floor_tiles.blend": "25007c7668e28a217fedfd9fec752a770326230f1559aa80a3e52a2f83c5f04b",
+    "floor_tiles.glb": "a9395c799d33b3437f8c564cfd1414d6361506fd2813681865a52cad6c31fb9b"
+  }
+}

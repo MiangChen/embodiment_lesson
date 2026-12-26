@@ -1,0 +1,76 @@
+{
+  "title": "11  无线话筒与翻页器",
+  "overall_bounds_mm": [
+    [
+      -86.0,
+      -45.5,
+      0.0
+    ],
+    [
+      130.0,
+      41.0,
+      257.0
+    ],
+    [
+      216.0,
+      86.5,
+      257.0
+    ]
+  ],
+  "children": {
+    "01  无线话筒": [
+      [
+        -86.0,
+        -29.0,
+        0.0
+      ],
+      [
+        -28.0,
+        29.0,
+        257.0
+      ],
+      [
+        58.0,
+        58.0,
+        257.0
+      ]
+    ],
+    "02  接收器与翻页器": [
+      [
+        -46.0,
+        -45.5,
+        0.0
+      ],
+      [
+        130.0,
+        41.0,
+        63.5
+      ],
+      [
+        176.0,
+        86.5,
+        63.5
+      ]
+    ]
+  },
+  "meshes": 2,
+  "triangles": 4012,
+  "checks": {
+    "mic_height_mm": 260,
+    "receiver_mm": [
+      180,
+      90,
+      60
+    ],
+    "wireless": "2.4G",
+    "battery": "锂电池",
+    "buttons": "翻页/音量"
+  },
+  "blend_validated": true,
+  "glb_validated": true,
+  "images_embedded": 0,
+  "sha256": {
+    "wireless_mic.blend": "7a382385c8adb83d7ee264a0b559cf0de1f12f1e25ceb9bb7cb91b0c5f6e5772",
+    "wireless_mic.glb": "ca042c647a2b10739ce247ca8f1bd37c3aad29a62448211e2f9b6b5f9f378693"
+  }
+}

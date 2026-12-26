@@ -1,0 +1,161 @@
+{
+  "blender": {
+    "flexible_line.blend": {
+      "assets": 22,
+      "packed_images": 9,
+      "objects_in_scene": 1478,
+      "independent": true,
+      "previews": 22,
+      "workspace": "柔性产线"
+    },
+    "debug_center_with_assets.blend": {
+      "assets": 22,
+      "packed_images": 19,
+      "objects_in_scene": 131,
+      "independent": true,
+      "previews": 22,
+      "workspace": "柔性产线"
+    },
+    "scene_geometry_transforms_material_slots_and_groups_match": true,
+    "instances_tested_in_memory": 22
+  },
+  "roundtrip": [
+    {
+      "id": "flexible_line",
+      "mesh_objects": 1696,
+      "min_z_m": -0.0,
+      "max_bound_error_m": 4.8e-08
+    },
+    {
+      "id": "populated_sandbox",
+      "mesh_objects": 1612,
+      "min_z_m": -0.0,
+      "max_bound_error_m": 2.7e-08
+    },
+    {
+      "id": "training_sandbox",
+      "mesh_objects": 275,
+      "min_z_m": -0.0,
+      "max_bound_error_m": 1.4e-08
+    },
+    {
+      "id": "mobile_manipulator",
+      "mesh_objects": 314,
+      "min_z_m": -0.0,
+      "max_bound_error_m": 3.1e-08
+    },
+    {
+      "id": "material_carrier",
+      "mesh_objects": 258,
+      "min_z_m": 0.0,
+      "max_bound_error_m": 1.14e-07
+    },
+    {
+      "id": "dual_arm_cell",
+      "mesh_objects": 292,
+      "min_z_m": 0.0,
+      "max_bound_error_m": 1e-08
+    },
+    {
+      "id": "vision_inspection",
+      "mesh_objects": 72,
+      "min_z_m": 0.0,
+      "max_bound_error_m": 2.8e-08
+    },
+    {
+      "id": "raw_materials",
+      "mesh_objects": 241,
+      "min_z_m": 0.0,
+      "max_bound_error_m": 1e-08
+    },
+    {
+      "id": "finished_goods",
+      "mesh_objects": 160,
+      "min_z_m": 0.0,
+      "max_bound_error_m": 1e-08
+    },
+    {
+      "id": "teaching_console",
+      "mesh_objects": 24,
+      "min_z_m": 0.0,
+      "max_bound_error_m": 4.3e-08
+    },
+    {
+      "id": "display_wall",
+      "mesh_objects": 60,
+      "min_z_m": 0.0,
+      "max_bound_error_m": 4.8e-08
+    },
+    {
+      "id": "mobile_arm",
+      "mesh_objects": 122,
+      "min_z_m": 1e-08,
+      "max_bound_error_m": 5e-08
+    },
+    {
+      "id": "pick_arm",
+      "mesh_objects": 107,
+      "min_z_m": -1e-08,
+      "max_bound_error_m": 4.9e-08
+    },
+    {
+      "id": "place_arm",
+      "mesh_objects": 122,
+      "min_z_m": -1e-08,
+      "max_bound_error_m": 4.9e-08
+    },
+    {
+      "id": "chassis_01",
+      "mesh_objects": 192,
+      "min_z_m": -0.0,
+      "max_bound_error_m": 3.1e-08
+    },
+    {
+      "id": "chassis_02",
+      "mesh_objects": 190,
+      "min_z_m": -0.0,
+      "max_bound_error_m": 3.8e-08
+    },
+    {
+      "id": "lift_module",
+      "mesh_objects": 68,
+      "min_z_m": 0.0,
+      "max_bound_error_m": 5.1e-08
+    },
+    {
+      "id": "stereo_vision",
+      "mesh_objects": 11,
+      "min_z_m": 0.0,
+      "max_bound_error_m": 4e-09
+    },
+    {
+      "id": "workbench",
+      "mesh_objects": 52,
+      "min_z_m": 0.0,
+      "max_bound_error_m": 3.9e-08
+    },
+    {
+      "id": "populated_sandbox_5x4",
+      "mesh_objects": 1460,
+      "min_z_m": -0.0,
+      "max_bound_error_m": 4e-09
+    },
+    {
+      "id": "training_sandbox_5x4",
+      "mesh_objects": 123,
+      "min_z_m": -0.0,
+      "max_bound_error_m": 4e-09
+    },
+    {
+      "id": "zone_5x4",
+      "mesh_objects": 1614,
+      "min_z_m": -0.0,
+      "max_bound_error_m": 4e-09
+    }
+  ],
+  "verified_glbs": 22,
+  "standalone_glbs": 22,
+  "verified_previews": 22,
+  "library_sha256": "931e122f0204690bdff323c4d5d18a770890d5f1c732ae754d0ea9ce1a801ea1",
+  "center_with_assets_sha256": "d8964b94f6145f8671f79c5586314d02ae2e90b4926aca01b387671811fc6a04"
+}

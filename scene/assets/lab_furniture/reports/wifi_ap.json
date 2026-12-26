@@ -1,0 +1,56 @@
+{
+  "title": "10  吸顶式无线AP",
+  "overall_bounds_mm": [
+    [
+      -90.0,
+      -90.0,
+      0.0
+    ],
+    [
+      90.0,
+      90.0,
+      39.9
+    ],
+    [
+      180.0,
+      180.0,
+      39.9
+    ]
+  ],
+  "children": {
+    "01  吸顶无线AP  |  180 × 180 × 40 mm": [
+      [
+        -90.0,
+        -90.0,
+        0.0
+      ],
+      [
+        90.0,
+        90.0,
+        39.9
+      ],
+      [
+        180.0,
+        180.0,
+        39.9
+      ]
+    ]
+  },
+  "meshes": 1,
+  "triangles": 5260,
+  "checks": {
+    "diameter_mm": 180,
+    "height_mm": 40,
+    "lan": "1000 Mbps",
+    "wifi": "Wi-Fi 6",
+    "bands": "2.4G + 5G",
+    "poe": true
+  },
+  "blend_validated": true,
+  "glb_validated": true,
+  "images_embedded": 0,
+  "sha256": {
+    "wifi_ap.blend": "7716978c5d291c80caf646b4fd1182f1d074bc4f186dba8582bac51b5933708b",
+    "wifi_ap.glb": "d5ae361701076408bb18a4c93b71eac90f3489120b8b5f55e2fdd4cb46ee09cd"
+  }
+}

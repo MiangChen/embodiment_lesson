@@ -1,0 +1,1253 @@
+{
+  "library": "robot-debug-center / flexible line assets",
+  "version": "1.1",
+  "description": "柔性产线资产，独立于调试中心的已摆放对象。总成与组件存在包含关系。",
+  "units": "meters",
+  "gltf_up_axis": "Y",
+  "blender_up_axis": "Z",
+  "source_policy": "原始文件在 source 与 previews/original。工作资产不包含原地面、灯光、镜头和尺寸框。总成中控制台相对原文件降低 10.5 mm，背景墙升高 22.5 mm，与沙盘底面齐平。",
+  "source_files": [
+    {
+      "file": "source/柔性产线实训沙盘.blend",
+      "bytes": 19312145,
+      "sha256": "13048687fd018b2d31fad534c853182fdf2870921d52d8fbd2f68d19fa40edbe"
+    },
+    {
+      "file": "source/柔性产线建模源文件.sculta",
+      "bytes": 329284,
+      "sha256": "e768bed4c3e6119055ffef3e92a6ee8541848acd096ab19a599d2d36777078d8"
+    },
+    {
+      "file": "previews/original/产线全景.png",
+      "bytes": 4826573,
+      "sha256": "37c7eda53fa294bf4fb024f0a10ddff1f581201464176e26c87635518b242d84"
+    },
+    {
+      "file": "previews/original/抓取特写.png",
+      "bytes": 2711513,
+      "sha256": "3dcc2d1d04202a198e4e07917613e13f7ecc6e0fb14e4bdfc59a7b08d5675304"
+    },
+    {
+      "file": "previews/original/沙盘布局.png",
+      "bytes": 4135650,
+      "sha256": "f967a0f62d889a36d6c673a844663ead0171b0c8be9f7aa90758334457334b86"
+    },
+    {
+      "file": "previews/original/车身尺寸.png",
+      "bytes": 915183,
+      "sha256": "aa58fd5166bfe0da4921d304492ca1f75f72a2c53101958b904430be949ca3c2"
+    }
+  ],
+  "models": [
+    {
+      "id": "flexible_line",
+      "category": "总成",
+      "display_name": "产线总成",
+      "collection": "01  产线总成",
+      "file": "assemblies/flexible_line.glb",
+      "preview": "previews/flexible_line.png",
+      "pivot_in_source_m": [
+        0.0,
+        0.0,
+        -0.0975
+      ],
+      "yaw_in_source_deg": 0.0,
+      "blender_bounds_m": [
+        [
+          -3.8339999,
+          -0.935,
+          -0.0
+        ],
+        [
+          3.8375001,
+          2.3099999,
+          2.7
+        ]
+      ],
+      "blender_extents_m": [
+        7.6715002,
+        3.2449999,
+        2.7
+      ],
+      "mesh_objects": 1696,
+      "path": "assets/flexible_line/assemblies/flexible_line.glb",
+      "format": "GLB 2.0",
+      "formats": "Blender + Sculta",
+      "license": "用户提供的项目模型，未另附授权条款",
+      "raw": "assets/flexible_line/source",
+      "source_file": "assets/flexible_line/source/柔性产线实训沙盘.blend",
+      "source_sha256": "13048687fd018b2d31fad534c853182fdf2870921d52d8fbd2f68d19fa40edbe",
+      "sha256": "6df1ad879a59d11c01be0b7e5cb60993911c47ee2449a4c04ede06bf9a3ca4bf",
+      "bytes": 9530792,
+      "preview_bytes": 674912,
+      "preview_sha256": "2db265de724b3e9a62dec4bc942b5bff7431ca9c84735a29d89961a0f9c8ff3a",
+      "triangles": 312244,
+      "vertices": 280407,
+      "extents_m": [
+        7.6715002,
+        2.7,
+        3.2449999
+      ],
+      "source_glb_nodes": 1716,
+      "source_glb_meshes": 1696,
+      "source_glb_materials": 27,
+      "source_glb_textures": 13,
+      "source_glb_images": 9
+    },
+    {
+      "id": "populated_sandbox",
+      "category": "总成",
+      "display_name": "实训沙盘总成",
+      "collection": "02  实训沙盘总成",
+      "file": "assemblies/populated_sandbox.glb",
+      "preview": "previews/populated_sandbox.png",
+      "pivot_in_source_m": [
+        0.0,
+        0.0,
+        -0.0975
+      ],
+      "yaw_in_source_deg": 0.0,
+      "blender_bounds_m": [
+        [
+          -1.385,
+          -0.935,
+          -0.0
+        ],
+        [
+          1.385,
+          0.935,
+          0.697
+        ]
+      ],
+      "blender_extents_m": [
+        2.77,
+        1.87,
+        0.697
+      ],
+      "mesh_objects": 1612,
+      "path": "assets/flexible_line/assemblies/populated_sandbox.glb",
+      "format": "GLB 2.0",
+      "formats": "Blender + Sculta",
+      "license": "用户提供的项目模型，未另附授权条款",
+      "raw": "assets/flexible_line/source",
+      "source_file": "assets/flexible_line/source/柔性产线实训沙盘.blend",
+      "source_sha256": "13048687fd018b2d31fad534c853182fdf2870921d52d8fbd2f68d19fa40edbe",
+      "sha256": "525bf4281a6297c7e09c479b4cb888c15e260b2508530606b8afb249989feb30",
+      "bytes": 9006148,
+      "preview_bytes": 763096,
+      "preview_sha256": "da5f1384731beb7d4e6e831f123d0f8b4222fe971836a32ed2639f6c43a253ea",
+      "triangles": 301588,
+      "vertices": 268011,
+      "extents_m": [
+        2.77,
+        0.697,
+        1.87
+      ],
+      "source_glb_nodes": 1630,
+      "source_glb_meshes": 1612,
+      "source_glb_materials": 22,
+      "source_glb_textures": 7,
+      "source_glb_images": 6
+    },
+    {
+      "id": "training_sandbox",
+      "category": "沙盘",
+      "display_name": "空沙盘与围板",
+      "collection": "03  空沙盘与围板",
+      "file": "platforms/training_sandbox.glb",
+      "preview": "previews/training_sandbox.png",
+      "pivot_in_source_m": [
+        0.0,
+        0.0,
+        -0.0975
+      ],
+      "yaw_in_source_deg": 0.0,
+      "blender_bounds_m": [
+        [
+          -1.385,
+          -0.935,
+          -0.0
+        ],
+        [
+          1.385,
+          0.935,
+          0.3645
+        ]
+      ],
+      "blender_extents_m": [
+        2.77,
+        1.87,
+        0.3645
+      ],
+      "mesh_objects": 275,
+      "path": "assets/flexible_line/platforms/training_sandbox.glb",
+      "format": "GLB 2.0",
+      "formats": "Blender + Sculta",
+      "license": "用户提供的项目模型，未另附授权条款",
+      "raw": "assets/flexible_line/source",
+      "source_file": "assets/flexible_line/source/柔性产线实训沙盘.blend",
+      "source_sha256": "13048687fd018b2d31fad534c853182fdf2870921d52d8fbd2f68d19fa40edbe",
+      "sha256": "f04b479f800ff7ac50c6e9fa0ecc657a6fa9164a6e28c24bca97faf5233bed40",
+      "bytes": 496936,
+      "preview_bytes": 683465,
+      "preview_sha256": "5d4683e3c4d06633cfed3ccb3b7c9d2ab88a6e37c3f7aedc9a385191dc66f582",
+      "triangles": 9204,
+      "vertices": 12940,
+      "extents_m": [
+        2.77,
+        0.3645,
+        1.87
+      ],
+      "source_glb_nodes": 279,
+      "source_glb_meshes": 275,
+      "source_glb_materials": 9,
+      "source_glb_textures": 0,
+      "source_glb_images": 0
+    },
+    {
+      "id": "mobile_manipulator",
+      "category": "移动机器人",
+      "display_name": "移动操作机器人",
+      "collection": "04  移动操作机器人",
+      "file": "robots/mobile_manipulator.glb",
+      "preview": "previews/mobile_manipulator.png",
+      "pivot_in_source_m": [
+        -0.742,
+        -0.42,
+        -0.0
+      ],
+      "yaw_in_source_deg": -29.0,
+      "blender_bounds_m": [
+        [
+          -0.1740001,
+          -0.115,
+          -0.0
+        ],
+        [
+          0.174,
+          0.115,
+          0.4969048
+        ]
+      ],
+      "blender_extents_m": [
+        0.3480001,
+        0.23,
+        0.4969048
+      ],
+      "mesh_objects": 314,
+      "path": "assets/flexible_line/robots/mobile_manipulator.glb",
+      "format": "GLB 2.0",
+      "formats": "Blender + Sculta",
+      "license": "用户提供的项目模型，未另附授权条款",
+      "raw": "assets/flexible_line/source",
+      "source_file": "assets/flexible_line/source/柔性产线实训沙盘.blend",
+      "source_sha256": "13048687fd018b2d31fad534c853182fdf2870921d52d8fbd2f68d19fa40edbe",
+      "sha256": "74554ba5ab791e9c05639cc1b7b6069f5c3f999724e31be1cdd0152aa7797fd9",
+      "bytes": 2189536,
+      "preview_bytes": 697612,
+      "preview_sha256": "a2985efddb1488a1a05638860dd483e36d14ddf2cbd80f70b420490623632571",
+      "triangles": 76172,
+      "vertices": 62603,
+      "extents_m": [
+        0.3480001,
+        0.4969048,
+        0.23
+      ],
+      "source_glb_nodes": 318,
+      "source_glb_meshes": 314,
+      "source_glb_materials": 11,
+      "source_glb_textures": 0,
+      "source_glb_images": 0
+    },
+    {
+      "id": "material_carrier",
+      "category": "移动机器人",
+      "display_name": "物料搬运车",
+      "collection": "05  物料搬运车",
+      "file": "robots/material_carrier.glb",
+      "preview": "previews/material_carrier.png",
+      "pivot_in_source_m": [
+        0.782,
+        -0.425,
+        0.0
+      ],
+      "yaw_in_source_deg": -149.0,
+      "blender_bounds_m": [
+        [
+          -0.174,
+          -0.1150001,
+          -0.0
+        ],
+        [
+          0.272,
+          0.115,
+          0.4155
+        ]
+      ],
+      "blender_extents_m": [
+        0.446,
+        0.2300001,
+        0.4155
+      ],
+      "mesh_objects": 258,
+      "path": "assets/flexible_line/robots/material_carrier.glb",
+      "format": "GLB 2.0",
+      "formats": "Blender + Sculta",
+      "license": "用户提供的项目模型，未另附授权条款",
+      "raw": "assets/flexible_line/source",
+      "source_file": "assets/flexible_line/source/柔性产线实训沙盘.blend",
+      "source_sha256": "13048687fd018b2d31fad534c853182fdf2870921d52d8fbd2f68d19fa40edbe",
+      "sha256": "bab573b88253d06cd88e3621fefe3f9c56066bcf7c93ae17a5ef25ccf8bc7328",
+      "bytes": 1865208,
+      "preview_bytes": 705846,
+      "preview_sha256": "d499bfc3ff7bc9548d2152a205a18e51362d87746311c881044baa4df8ec619a",
+      "triangles": 59832,
+      "vertices": 54428,
+      "extents_m": [
+        0.446,
+        0.4155,
+        0.2300001
+      ],
+      "source_glb_nodes": 262,
+      "source_glb_meshes": 258,
+      "source_glb_materials": 11,
+      "source_glb_textures": 0,
+      "source_glb_images": 0
+    },
+    {
+      "id": "dual_arm_cell",
+      "category": "工位",
+      "display_name": "双机械臂作业台",
+      "collection": "06  双机械臂作业台",
+      "file": "stations/dual_arm_cell.glb",
+      "preview": "previews/dual_arm_cell.png",
+      "pivot_in_source_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw_in_source_deg": 0.0,
+      "blender_bounds_m": [
+        [
+          -0.4275,
+          -0.2755,
+          0.0
+        ],
+        [
+          0.4275,
+          0.2755,
+          0.4584048
+        ]
+      ],
+      "blender_extents_m": [
+        0.855,
+        0.551,
+        0.4584048
+      ],
+      "mesh_objects": 292,
+      "path": "assets/flexible_line/stations/dual_arm_cell.glb",
+      "format": "GLB 2.0",
+      "formats": "Blender + Sculta",
+      "license": "用户提供的项目模型，未另附授权条款",
+      "raw": "assets/flexible_line/source",
+      "source_file": "assets/flexible_line/source/柔性产线实训沙盘.blend",
+      "source_sha256": "13048687fd018b2d31fad534c853182fdf2870921d52d8fbd2f68d19fa40edbe",
+      "sha256": "0cff6235ab615c8f6d747bc52edce9b2f78e9eafe1d19271f9149e018a6ca2e2",
+      "bytes": 1697872,
+      "preview_bytes": 713392,
+      "preview_sha256": "13172a17d1e6105d5ca420a95344f804a11d50a460983bfac19d00c6f7a99a3f",
+      "triangles": 60920,
+      "vertices": 48225,
+      "extents_m": [
+        0.855,
+        0.4584048,
+        0.551
+      ],
+      "source_glb_nodes": 298,
+      "source_glb_meshes": 292,
+      "source_glb_materials": 10,
+      "source_glb_textures": 2,
+      "source_glb_images": 1
+    },
+    {
+      "id": "vision_inspection",
+      "category": "工位",
+      "display_name": "视觉检测线",
+      "collection": "07  视觉检测线",
+      "file": "stations/vision_inspection.glb",
+      "preview": "previews/vision_inspection.png",
+      "pivot_in_source_m": [
+        0.0,
+        0.634,
+        0.0
+      ],
+      "yaw_in_source_deg": 0.0,
+      "blender_bounds_m": [
+        [
+          -0.368,
+          -0.1295,
+          0.0
+        ],
+        [
+          0.368,
+          0.1295,
+          0.5995
+        ]
+      ],
+      "blender_extents_m": [
+        0.736,
+        0.2589999,
+        0.5995
+      ],
+      "mesh_objects": 72,
+      "path": "assets/flexible_line/stations/vision_inspection.glb",
+      "format": "GLB 2.0",
+      "formats": "Blender + Sculta",
+      "license": "用户提供的项目模型，未另附授权条款",
+      "raw": "assets/flexible_line/source",
+      "source_file": "assets/flexible_line/source/柔性产线实训沙盘.blend",
+      "source_sha256": "13048687fd018b2d31fad534c853182fdf2870921d52d8fbd2f68d19fa40edbe",
+      "sha256": "119044b3eb5e25f70c7eec3e3f515b16bec7d9e2a1b3368e842ed6339bceda35",
+      "bytes": 415976,
+      "preview_bytes": 694726,
+      "preview_sha256": "10294fd78ca7f7b703277c9708f44e5d99ce29388489f1e2f2d0c4b1202f2536",
+      "triangles": 14888,
+      "vertices": 13449,
+      "extents_m": [
+        0.736,
+        0.5995,
+        0.2589999
+      ],
+      "source_glb_nodes": 74,
+      "source_glb_meshes": 72,
+      "source_glb_materials": 9,
+      "source_glb_textures": 1,
+      "source_glb_images": 1
+    },
+    {
+      "id": "raw_materials",
+      "category": "工位",
+      "display_name": "原料工位",
+      "collection": "08  原料工位",
+      "file": "stations/raw_materials.glb",
+      "preview": "previews/raw_materials.png",
+      "pivot_in_source_m": [
+        1.0599999,
+        0.535,
+        0.0
+      ],
+      "yaw_in_source_deg": 0.0,
+      "blender_bounds_m": [
+        [
+          -0.205,
+          -0.1705,
+          0.0
+        ],
+        [
+          0.205,
+          0.1645,
+          0.426
+        ]
+      ],
+      "blender_extents_m": [
+        0.41,
+        0.335,
+        0.426
+      ],
+      "mesh_objects": 241,
+      "path": "assets/flexible_line/stations/raw_materials.glb",
+      "format": "GLB 2.0",
+      "formats": "Blender + Sculta",
+      "license": "用户提供的项目模型，未另附授权条款",
+      "raw": "assets/flexible_line/source",
+      "source_file": "assets/flexible_line/source/柔性产线实训沙盘.blend",
+      "source_sha256": "13048687fd018b2d31fad534c853182fdf2870921d52d8fbd2f68d19fa40edbe",
+      "sha256": "39b7accbf98be57fc94c63f9e5517852ce7f53df3bc13456d61fb898f5a04c0d",
+      "bytes": 1316472,
+      "preview_bytes": 698203,
+      "preview_sha256": "a44bafd792f3eaaefece7214d6f3ef4746108a01ab7aaa86103c952032eb768e",
+      "triangles": 41744,
+      "vertices": 42427,
+      "extents_m": [
+        0.41,
+        0.426,
+        0.335
+      ],
+      "source_glb_nodes": 243,
+      "source_glb_meshes": 241,
+      "source_glb_materials": 8,
+      "source_glb_textures": 2,
+      "source_glb_images": 2
+    },
+    {
+      "id": "finished_goods",
+      "category": "工位",
+      "display_name": "成品工位",
+      "collection": "09  成品工位",
+      "file": "stations/finished_goods.glb",
+      "preview": "previews/finished_goods.png",
+      "pivot_in_source_m": [
+        -1.0599999,
+        0.535,
+        0.0
+      ],
+      "yaw_in_source_deg": 0.0,
+      "blender_bounds_m": [
+        [
+          -0.205,
+          -0.1705,
+          0.0
+        ],
+        [
+          0.205,
+          0.1645,
+          0.426
+        ]
+      ],
+      "blender_extents_m": [
+        0.41,
+        0.335,
+        0.426
+      ],
+      "mesh_objects": 160,
+      "path": "assets/flexible_line/stations/finished_goods.glb",
+      "format": "GLB 2.0",
+      "formats": "Blender + Sculta",
+      "license": "用户提供的项目模型，未另附授权条款",
+      "raw": "assets/flexible_line/source",
+      "source_file": "assets/flexible_line/source/柔性产线实训沙盘.blend",
+      "source_sha256": "13048687fd018b2d31fad534c853182fdf2870921d52d8fbd2f68d19fa40edbe",
+      "sha256": "47d4cee38fc0a5088e2cba6c1249c22fb9c2a153a6e17e15696e204433f46b93",
+      "bytes": 1083388,
+      "preview_bytes": 683058,
+      "preview_sha256": "31f0e65322adc774d6f69e9dc5d3de4b944ef1a1dea5d6f5a3dced0cecf82ff6",
+      "triangles": 38828,
+      "vertices": 33939,
+      "extents_m": [
+        0.41,
+        0.426,
+        0.335
+      ],
+      "source_glb_nodes": 162,
+      "source_glb_meshes": 160,
+      "source_glb_materials": 8,
+      "source_glb_textures": 2,
+      "source_glb_images": 2
+    },
+    {
+      "id": "teaching_console",
+      "category": "工位",
+      "display_name": "教学控制台",
+      "collection": "10  教学控制台",
+      "file": "stations/teaching_console.glb",
+      "preview": "previews/teaching_console.png",
+      "pivot_in_source_m": [
+        0.0,
+        1.64,
+        -0.087
+      ],
+      "yaw_in_source_deg": 0.0,
+      "blender_bounds_m": [
+        [
+          -1.5180001,
+          -0.329,
+          0.0
+        ],
+        [
+          1.5180001,
+          0.3925,
+          1.39
+        ]
+      ],
+      "blender_extents_m": [
+        3.0360003,
+        0.7215,
+        1.39
+      ],
+      "mesh_objects": 24,
+      "path": "assets/flexible_line/stations/teaching_console.glb",
+      "format": "GLB 2.0",
+      "formats": "Blender + Sculta",
+      "license": "用户提供的项目模型，未另附授权条款",
+      "raw": "assets/flexible_line/source",
+      "source_file": "assets/flexible_line/source/柔性产线实训沙盘.blend",
+      "source_sha256": "13048687fd018b2d31fad534c853182fdf2870921d52d8fbd2f68d19fa40edbe",
+      "sha256": "b7d04bbd96d8efbe19eb44ec9925f6a01f0a96c91b9f75b371fa7b35f0707d5d",
+      "bytes": 284132,
+      "preview_bytes": 712264,
+      "preview_sha256": "0fe93eb70568c0311ab40245f8167cac72fad0914044f186f48fce6a518a7420",
+      "triangles": 3168,
+      "vertices": 4056,
+      "extents_m": [
+        3.0360003,
+        1.39,
+        0.7215
+      ],
+      "source_glb_nodes": 27,
+      "source_glb_meshes": 24,
+      "source_glb_materials": 8,
+      "source_glb_textures": 6,
+      "source_glb_images": 3
+    },
+    {
+      "id": "display_wall",
+      "category": "配套",
+      "display_name": "展示背景墙",
+      "collection": "11  展示背景墙",
+      "file": "fixtures/display_wall.glb",
+      "preview": "previews/display_wall.png",
+      "pivot_in_source_m": [
+        0.0,
+        2.27,
+        -0.12
+      ],
+      "yaw_in_source_deg": 0.0,
+      "blender_bounds_m": [
+        [
+          -3.8339999,
+          -0.1399999,
+          0.0
+        ],
+        [
+          3.8375001,
+          0.04,
+          2.7
+        ]
+      ],
+      "blender_extents_m": [
+        7.6715002,
+        0.1799999,
+        2.7
+      ],
+      "mesh_objects": 60,
+      "path": "assets/flexible_line/fixtures/display_wall.glb",
+      "format": "GLB 2.0",
+      "formats": "Blender + Sculta",
+      "license": "用户提供的项目模型，未另附授权条款",
+      "raw": "assets/flexible_line/source",
+      "source_file": "assets/flexible_line/source/柔性产线实训沙盘.blend",
+      "source_sha256": "13048687fd018b2d31fad534c853182fdf2870921d52d8fbd2f68d19fa40edbe",
+      "sha256": "99d82c46ea4bbce20b29d8d2bd49d0d885d3a2212da4bff20921a13fc5783611",
+      "bytes": 242528,
+      "preview_bytes": 601096,
+      "preview_sha256": "69e2463b62b8a7ca6db94c06cd05234ff3603e1edb50b0cb27ee2d104597417d",
+      "triangles": 7488,
+      "vertices": 8340,
+      "extents_m": [
+        7.6715002,
+        2.7,
+        0.1799999
+      ],
+      "source_glb_nodes": 61,
+      "source_glb_meshes": 60,
+      "source_glb_materials": 4,
+      "source_glb_textures": 0,
+      "source_glb_images": 0
+    },
+    {
+      "id": "mobile_arm",
+      "category": "机械臂",
+      "display_name": "车载机械臂",
+      "collection": "12  车载机械臂",
+      "file": "arms/mobile_arm.glb",
+      "preview": "previews/mobile_arm.png",
+      "pivot_in_source_m": [
+        -0.776,
+        -0.401,
+        0.19
+      ],
+      "yaw_in_source_deg": 0.0,
+      "blender_bounds_m": [
+        [
+          -0.105075,
+          -0.1083384,
+          -0.0
+        ],
+        [
+          0.1742091,
+          0.0847005,
+          0.3069048
+        ]
+      ],
+      "blender_extents_m": [
+        0.2792841,
+        0.1930388,
+        0.3069048
+      ],
+      "mesh_objects": 122,
+      "path": "assets/flexible_line/arms/mobile_arm.glb",
+      "format": "GLB 2.0",
+      "formats": "Blender + Sculta",
+      "license": "用户提供的项目模型，未另附授权条款",
+      "raw": "assets/flexible_line/source",
+      "source_file": "assets/flexible_line/source/柔性产线实训沙盘.blend",
+      "source_sha256": "13048687fd018b2d31fad534c853182fdf2870921d52d8fbd2f68d19fa40edbe",
+      "sha256": "80b08db8ae69ac7e9024aae5c2ed9ccc38ae4be33a8c242e52a5f0fc9ae230d0",
+      "bytes": 723520,
+      "preview_bytes": 646067,
+      "preview_sha256": "915f283518e26ec3a6c1337d7e5be6dfa538183dcb73b76b2b57814ed09eff2a",
+      "triangles": 26732,
+      "vertices": 20069,
+      "extents_m": [
+        0.2792841,
+        0.3069048,
+        0.1930388
+      ],
+      "source_glb_nodes": 124,
+      "source_glb_meshes": 122,
+      "source_glb_materials": 8,
+      "source_glb_textures": 0,
+      "source_glb_images": 0
+    },
+    {
+      "id": "pick_arm",
+      "category": "机械臂",
+      "display_name": "取件机械臂",
+      "collection": "13  取件机械臂",
+      "file": "arms/pick_arm.glb",
+      "preview": "previews/pick_arm.png",
+      "pivot_in_source_m": [
+        -0.202,
+        0.012,
+        0.1515
+      ],
+      "yaw_in_source_deg": 0.0,
+      "blender_bounds_m": [
+        [
+          -0.1465878,
+          -0.1465878,
+          -0.0
+        ],
+        [
+          0.1002861,
+          0.095948,
+          0.3069048
+        ]
+      ],
+      "blender_extents_m": [
+        0.246874,
+        0.2425358,
+        0.3069048
+      ],
+      "mesh_objects": 107,
+      "path": "assets/flexible_line/arms/pick_arm.glb",
+      "format": "GLB 2.0",
+      "formats": "Blender + Sculta",
+      "license": "用户提供的项目模型，未另附授权条款",
+      "raw": "assets/flexible_line/source",
+      "source_file": "assets/flexible_line/source/柔性产线实训沙盘.blend",
+      "source_sha256": "13048687fd018b2d31fad534c853182fdf2870921d52d8fbd2f68d19fa40edbe",
+      "sha256": "d14718b3008e1c7daf6a8eeab93a173227515a269dd6c37f1d63c6df8212e797",
+      "bytes": 630280,
+      "preview_bytes": 676116,
+      "preview_sha256": "16fe176d69ac1aadae286258a0789a8b2396d094ab7ba46934a717dba203f582",
+      "triangles": 24092,
+      "vertices": 17331,
+      "extents_m": [
+        0.246874,
+        0.3069048,
+        0.2425358
+      ],
+      "source_glb_nodes": 109,
+      "source_glb_meshes": 107,
+      "source_glb_materials": 7,
+      "source_glb_textures": 0,
+      "source_glb_images": 0
+    },
+    {
+      "id": "place_arm",
+      "category": "机械臂",
+      "display_name": "放置机械臂",
+      "collection": "14  放置机械臂",
+      "file": "arms/place_arm.glb",
+      "preview": "previews/place_arm.png",
+      "pivot_in_source_m": [
+        0.202,
+        0.012,
+        0.1515
+      ],
+      "yaw_in_source_deg": 0.0,
+      "blender_bounds_m": [
+        [
+          -0.095948,
+          -0.1465878,
+          -0.0
+        ],
+        [
+          0.1465878,
+          0.1002861,
+          0.3069048
+        ]
+      ],
+      "blender_extents_m": [
+        0.2425358,
+        0.246874,
+        0.3069048
+      ],
+      "mesh_objects": 122,
+      "path": "assets/flexible_line/arms/place_arm.glb",
+      "format": "GLB 2.0",
+      "formats": "Blender + Sculta",
+      "license": "用户提供的项目模型，未另附授权条款",
+      "raw": "assets/flexible_line/source",
+      "source_file": "assets/flexible_line/source/柔性产线实训沙盘.blend",
+      "source_sha256": "13048687fd018b2d31fad534c853182fdf2870921d52d8fbd2f68d19fa40edbe",
+      "sha256": "cad1b85ddcd6917b01bf829bea1e48aa6089cc7bbb76e75d93ed6dccf454a1d4",
+      "bytes": 720080,
+      "preview_bytes": 664139,
+      "preview_sha256": "1df65e085d782e8a6c05c876a39596744fc1ecf8d2bdf62bc5b6ae54a969e3f7",
+      "triangles": 26732,
+      "vertices": 19933,
+      "extents_m": [
+        0.2425358,
+        0.3069048,
+        0.246874
+      ],
+      "source_glb_nodes": 124,
+      "source_glb_meshes": 122,
+      "source_glb_materials": 8,
+      "source_glb_textures": 0,
+      "source_glb_images": 0
+    },
+    {
+      "id": "chassis_01",
+      "category": "组件",
+      "display_name": "移动操作底盘",
+      "collection": "15  移动操作底盘",
+      "file": "components/chassis_01.glb",
+      "preview": "previews/chassis_01.png",
+      "pivot_in_source_m": [
+        -0.742,
+        -0.42,
+        -0.0
+      ],
+      "yaw_in_source_deg": -29.0,
+      "blender_bounds_m": [
+        [
+          -0.1740001,
+          -0.115,
+          -0.0
+        ],
+        [
+          0.174,
+          0.115,
+          0.22
+        ]
+      ],
+      "blender_extents_m": [
+        0.3480001,
+        0.23,
+        0.22
+      ],
+      "mesh_objects": 192,
+      "path": "assets/flexible_line/components/chassis_01.glb",
+      "format": "GLB 2.0",
+      "formats": "Blender + Sculta",
+      "license": "用户提供的项目模型，未另附授权条款",
+      "raw": "assets/flexible_line/source",
+      "source_file": "assets/flexible_line/source/柔性产线实训沙盘.blend",
+      "source_sha256": "13048687fd018b2d31fad534c853182fdf2870921d52d8fbd2f68d19fa40edbe",
+      "sha256": "bfcb458d922c1c239f9a4ee0e0166f9dcee9c185ee4fa175c4e154a7e3ede0b7",
+      "bytes": 1467112,
+      "preview_bytes": 724313,
+      "preview_sha256": "f41c7950bf46d7a7e9bb4341f3fba648880e461dba83f864fc8073336ce8a0a1",
+      "triangles": 49440,
+      "vertices": 42534,
+      "extents_m": [
+        0.3480001,
+        0.22,
+        0.23
+      ],
+      "source_glb_nodes": 194,
+      "source_glb_meshes": 192,
+      "source_glb_materials": 10,
+      "source_glb_textures": 0,
+      "source_glb_images": 0
+    },
+    {
+      "id": "chassis_02",
+      "category": "组件",
+      "display_name": "物料搬运底盘",
+      "collection": "16  物料搬运底盘",
+      "file": "components/chassis_02.glb",
+      "preview": "previews/chassis_02.png",
+      "pivot_in_source_m": [
+        0.7819999,
+        -0.425,
+        0.0
+      ],
+      "yaw_in_source_deg": -149.0,
+      "blender_bounds_m": [
+        [
+          -0.1740001,
+          -0.1150001,
+          -0.0
+        ],
+        [
+          0.1739999,
+          0.115,
+          0.22
+        ]
+      ],
+      "blender_extents_m": [
+        0.348,
+        0.2300001,
+        0.22
+      ],
+      "mesh_objects": 190,
+      "path": "assets/flexible_line/components/chassis_02.glb",
+      "format": "GLB 2.0",
+      "formats": "Blender + Sculta",
+      "license": "用户提供的项目模型，未另附授权条款",
+      "raw": "assets/flexible_line/source",
+      "source_file": "assets/flexible_line/source/柔性产线实训沙盘.blend",
+      "source_sha256": "13048687fd018b2d31fad534c853182fdf2870921d52d8fbd2f68d19fa40edbe",
+      "sha256": "94226af23b22d7accf1571d1df9f4b44ab2a36da3be505971e5dd9839148dd89",
+      "bytes": 1443388,
+      "preview_bytes": 715206,
+      "preview_sha256": "6672d4cee5d3721405efa85457994ebad7d9cc01c86c4715d02bbf6b96d902f0",
+      "triangles": 47864,
+      "vertices": 42003,
+      "extents_m": [
+        0.348,
+        0.22,
+        0.2300001
+      ],
+      "source_glb_nodes": 192,
+      "source_glb_meshes": 190,
+      "source_glb_materials": 10,
+      "source_glb_textures": 0,
+      "source_glb_images": 0
+    },
+    {
+      "id": "lift_module",
+      "category": "组件",
+      "display_name": "载物升降组件",
+      "collection": "17  载物升降组件",
+      "file": "components/lift_module.glb",
+      "preview": "previews/lift_module.png",
+      "pivot_in_source_m": [
+        0.724,
+        -0.4600001,
+        0.187
+      ],
+      "yaw_in_source_deg": 0.0,
+      "blender_bounds_m": [
+        [
+          -0.2138318,
+          -0.1704588,
+          0.0
+        ],
+        [
+          0.0558971,
+          0.0701892,
+          0.2285
+        ]
+      ],
+      "blender_extents_m": [
+        0.2697289,
+        0.2406479,
+        0.2285
+      ],
+      "mesh_objects": 68,
+      "path": "assets/flexible_line/components/lift_module.glb",
+      "format": "GLB 2.0",
+      "formats": "Blender + Sculta",
+      "license": "用户提供的项目模型，未另附授权条款",
+      "raw": "assets/flexible_line/source",
+      "source_file": "assets/flexible_line/source/柔性产线实训沙盘.blend",
+      "source_sha256": "13048687fd018b2d31fad534c853182fdf2870921d52d8fbd2f68d19fa40edbe",
+      "sha256": "a60d4e7b624008e3e9d32ea1978513b73cc07ebacfc229f3b9380b4e66a560bd",
+      "bytes": 422280,
+      "preview_bytes": 642457,
+      "preview_sha256": "4482153fe7194aa645eb74119ec3c361b130c29efd925a217e26d12284f7e551",
+      "triangles": 11968,
+      "vertices": 12425,
+      "extents_m": [
+        0.2697289,
+        0.2285,
+        0.2406479
+      ],
+      "source_glb_nodes": 70,
+      "source_glb_meshes": 68,
+      "source_glb_materials": 5,
+      "source_glb_textures": 0,
+      "source_glb_images": 0
+    },
+    {
+      "id": "stereo_vision",
+      "category": "组件",
+      "display_name": "双目视觉组件",
+      "collection": "18  双目视觉组件",
+      "file": "components/stereo_vision.glb",
+      "preview": "previews/stereo_vision.png",
+      "pivot_in_source_m": [
+        0.0,
+        0.05,
+        0.1515
+      ],
+      "yaw_in_source_deg": 0.0,
+      "blender_bounds_m": [
+        [
+          -0.0665,
+          -0.048903,
+          0.0
+        ],
+        [
+          0.0665,
+          0.048903,
+          0.3055
+        ]
+      ],
+      "blender_extents_m": [
+        0.133,
+        0.097806,
+        0.3055
+      ],
+      "mesh_objects": 11,
+      "path": "assets/flexible_line/components/stereo_vision.glb",
+      "format": "GLB 2.0",
+      "formats": "Blender + Sculta",
+      "license": "用户提供的项目模型，未另附授权条款",
+      "raw": "assets/flexible_line/source",
+      "source_file": "assets/flexible_line/source/柔性产线实训沙盘.blend",
+      "source_sha256": "13048687fd018b2d31fad534c853182fdf2870921d52d8fbd2f68d19fa40edbe",
+      "sha256": "10b978a98bcbd03a32fd74e72d0e007e643e8f7f055638807cae4e4274aa7c2f",
+      "bytes": 73540,
+      "preview_bytes": 596800,
+      "preview_sha256": "dd13f5cb5364c1377391781181c0cd5c670705aff01ba253640e79e5d4447cec",
+      "triangles": 2612,
+      "vertices": 2130,
+      "extents_m": [
+        0.133,
+        0.3055,
+        0.097806
+      ],
+      "source_glb_nodes": 13,
+      "source_glb_meshes": 11,
+      "source_glb_materials": 5,
+      "source_glb_textures": 0,
+      "source_glb_images": 0
+    },
+    {
+      "id": "workbench",
+      "category": "组件",
+      "display_name": "作业台底座",
+      "collection": "19  作业台底座",
+      "file": "components/workbench.glb",
+      "preview": "previews/workbench.png",
+      "pivot_in_source_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw_in_source_deg": 0.0,
+      "blender_bounds_m": [
+        [
+          -0.4275,
+          -0.2755,
+          0.0
+        ],
+        [
+          0.4275,
+          0.2755,
+          0.1861837
+        ]
+      ],
+      "blender_extents_m": [
+        0.855,
+        0.551,
+        0.1861837
+      ],
+      "mesh_objects": 52,
+      "path": "assets/flexible_line/components/workbench.glb",
+      "format": "GLB 2.0",
+      "formats": "Blender + Sculta",
+      "license": "用户提供的项目模型，未另附授权条款",
+      "raw": "assets/flexible_line/source",
+      "source_file": "assets/flexible_line/source/柔性产线实训沙盘.blend",
+      "source_sha256": "13048687fd018b2d31fad534c853182fdf2870921d52d8fbd2f68d19fa40edbe",
+      "sha256": "ccd157d6b9f3d46d354a32a57fa6acc5af761c406d454d1b1683b5ea467e6c1f",
+      "bytes": 278884,
+      "preview_bytes": 640134,
+      "preview_sha256": "0189dd458596e3fdd23ca9b1407aa22cd299c48a1f5a817db56ce1cf21178478",
+      "triangles": 7484,
+      "vertices": 8831,
+      "extents_m": [
+        0.855,
+        0.1861837,
+        0.551
+      ],
+      "source_glb_nodes": 54,
+      "source_glb_meshes": 52,
+      "source_glb_materials": 8,
+      "source_glb_textures": 2,
+      "source_glb_images": 1
+    },
+    {
+      "id": "populated_sandbox_5x4",
+      "display_name": "实训沙盘 5×4 m",
+      "category": "总成",
+      "collection": "20  实训沙盘 5×4 m",
+      "file": "assemblies/populated_sandbox_5x4.glb",
+      "preview": "previews/populated_sandbox_5x4.png",
+      "mesh_objects": 1460,
+      "blender_bounds_m": [
+        [
+          -2.5,
+          -2.0,
+          -0.0
+        ],
+        [
+          2.5,
+          2.0,
+          0.6970000267028809
+        ]
+      ],
+      "blender_extents_m": [
+        5.0,
+        4.0,
+        0.6970000267028809
+      ],
+      "pivot_in_source_m": [
+        0.0,
+        0.0,
+        -0.0975
+      ],
+      "yaw_in_source_deg": 0,
+      "path": "assets/flexible_line/assemblies/populated_sandbox_5x4.glb",
+      "format": "GLB 2.0",
+      "formats": "Blender + Sculta",
+      "license": "用户提供的项目模型，未另附授权条款",
+      "raw": "assets/flexible_line/source",
+      "source_file": "assets/flexible_line/source/柔性产线实训沙盘.blend",
+      "source_sha256": "13048687fd018b2d31fad534c853182fdf2870921d52d8fbd2f68d19fa40edbe",
+      "sha256": "34a76a9b1a9c7f2f0e6b7d988be935d2f72b231ce8171dfa23d103a83cdbedb8",
+      "bytes": 8689156,
+      "preview_bytes": 719088,
+      "preview_sha256": "f80b40fb327595de6af33e7820b3cbd9ca58f9124a9f5c35e3388b61d91ce1f4",
+      "triangles": 304812,
+      "vertices": 270335,
+      "extents_m": [
+        5.0,
+        0.6970000267028809,
+        4.0
+      ],
+      "source_glb_nodes": 1478,
+      "source_glb_meshes": 1395,
+      "source_glb_materials": 22,
+      "source_glb_textures": 7,
+      "source_glb_images": 6
+    },
+    {
+      "id": "training_sandbox_5x4",
+      "display_name": "空沙盘 5×4 m",
+      "category": "沙盘",
+      "collection": "21  空沙盘 5×4 m",
+      "file": "platforms/training_sandbox_5x4.glb",
+      "preview": "previews/training_sandbox_5x4.png",
+      "mesh_objects": 123,
+      "blender_bounds_m": [
+        [
+          -2.5,
+          -2.0,
+          -0.0
+        ],
+        [
+          2.5,
+          2.0,
+          0.3644999861717224
+        ]
+      ],
+      "blender_extents_m": [
+        5.0,
+        4.0,
+        0.3644999861717224
+      ],
+      "pivot_in_source_m": [
+        0.0,
+        0.0,
+        -0.0975
+      ],
+      "yaw_in_source_deg": 0,
+      "path": "assets/flexible_line/platforms/training_sandbox_5x4.glb",
+      "format": "GLB 2.0",
+      "formats": "Blender + Sculta",
+      "license": "用户提供的项目模型，未另附授权条款",
+      "raw": "assets/flexible_line/source",
+      "source_file": "assets/flexible_line/source/柔性产线实训沙盘.blend",
+      "source_sha256": "13048687fd018b2d31fad534c853182fdf2870921d52d8fbd2f68d19fa40edbe",
+      "sha256": "49987d0865beca4bd8bd498c96e48c90b7c9369ac8a53c21844aa7c9ab84f881",
+      "bytes": 182356,
+      "preview_bytes": 679058,
+      "preview_sha256": "6874fb899f7261ef5c878173c0e5c0ba1b7a8a547c43a320e08fd88c938ee457",
+      "triangles": 12428,
+      "vertices": 15264,
+      "extents_m": [
+        5.0,
+        0.3644999861717224,
+        4.0
+      ],
+      "source_glb_nodes": 127,
+      "source_glb_meshes": 58,
+      "source_glb_materials": 10,
+      "source_glb_textures": 0,
+      "source_glb_images": 0
+    },
+    {
+      "id": "zone_5x4",
+      "display_name": "含通道占地 5×4 m",
+      "category": "布置",
+      "collection": "22  含通道占地 5×4 m",
+      "file": "assemblies/zone_5x4.glb",
+      "preview": "previews/zone_5x4.png",
+      "mesh_objects": 1614,
+      "blender_bounds_m": [
+        [
+          -2.5,
+          -2.0,
+          -0.0
+        ],
+        [
+          2.5,
+          2.0,
+          0.6970000267028809
+        ]
+      ],
+      "blender_extents_m": [
+        5.0,
+        4.0,
+        0.6970000267028809
+      ],
+      "pivot_in_source_m": [
+        0.0,
+        0.0,
+        -0.0975
+      ],
+      "yaw_in_source_deg": 0,
+      "path": "assets/flexible_line/assemblies/zone_5x4.glb",
+      "format": "GLB 2.0",
+      "formats": "Blender + Sculta",
+      "license": "用户提供的项目模型，未另附授权条款",
+      "raw": "assets/flexible_line/source",
+      "source_file": "assets/flexible_line/source/柔性产线实训沙盘.blend",
+      "source_sha256": "13048687fd018b2d31fad534c853182fdf2870921d52d8fbd2f68d19fa40edbe",
+      "sha256": "b9fccb2d4b288d8031359ab16d34ffe38578e8411c5151b0801f8abf045b7529",
+      "bytes": 9016228,
+      "preview_bytes": 673254,
+      "preview_sha256": "09f7de0f59ef9303d37bd9df05dbf909bbf8361726d4ded0e2d06a75e6def18a",
+      "triangles": 301748,
+      "vertices": 268331,
+      "extents_m": [
+        5.0,
+        0.6970000267028809,
+        4.0
+      ],
+      "source_glb_nodes": 1633,
+      "source_glb_meshes": 1614,
+      "source_glb_materials": 22,
+      "source_glb_textures": 7,
+      "source_glb_images": 6
+    }
+  ]
+}

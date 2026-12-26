@@ -1,0 +1,56 @@
+{
+  "title": "08  网络机柜·600mm标准机柜",
+  "overall_bounds_mm": [
+    [
+      -300.0,
+      -300.0,
+      0.0
+    ],
+    [
+      300.0,
+      300.0,
+      600.0
+    ],
+    [
+      600.0,
+      600.0,
+      600.0
+    ]
+  ],
+  "children": {
+    "01  网络机柜  |  600 × 600 × 600 mm": [
+      [
+        -300.0,
+        -300.0,
+        0.0
+      ],
+      [
+        300.0,
+        300.0,
+        600.0
+      ],
+      [
+        600.0,
+        600.0,
+        600.0
+      ]
+    ]
+  },
+  "meshes": 1,
+  "triangles": 45600,
+  "checks": {
+    "width_mm": 600,
+    "height_mm": 600,
+    "depth_mm": 600,
+    "switches": 2,
+    "ports": 96,
+    "u_height": 1
+  },
+  "blend_validated": true,
+  "glb_validated": true,
+  "images_embedded": 0,
+  "sha256": {
+    "network_cabinet.blend": "60a95798dd56eac3b3dd779294e62b65d4e2c4a5c89ef42cddef75e667a1f485",
+    "network_cabinet.glb": "f291b4c16a5a57485a807680784c383bdcc47c253eb70d9d8720994d2cd1c3c3"
+  }
+}
